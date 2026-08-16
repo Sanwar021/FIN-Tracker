@@ -1,0 +1,16 @@
+# Runtime data
+finance.db
+finance.db-*
+*.log
+
+# Go build output
+finance-tracker.exe
+finance-tracker
+*.test
+coverage.out
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
